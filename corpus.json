@@ -1,0 +1,21 @@
+{
+ "corpus": "id/east-java/bojonegoro-regency/acts",
+ "path": "indonesia/east-java/bojonegoro-regency/acts",
+ "acts": 3,
+ "future_branch": "future",
+ "publisher": "JDIH Kabupaten Bojonegoro (Bagian Hukum Sekretariat Daerah Kabupaten Bojonegoro)",
+ "name": "Bojonegoro Regency (Indonesia)",
+ "code": "ID-JI-BOJONEGORO",
+ "language": "id",
+ "coverage": "3 acts, 3 dated versions from 2019-09-06 to 2020-11-20; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2019-09-06",
+ "record_to": "2026-11-01",
+ "checked_on": "2026-11-01",
+ "record_note": "Publisher: JDIH Kabupaten Bojonegoro (Bagian Hukum Sekretariat Daerah Kabupaten Bojonegoro).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/pasal-0*([0-9]+[a-z]?)\\.md",
+  "cites": "Pasal {n}([^0-9a-zA-Z]|$)"
+ }
+}
